@@ -1,0 +1,27 @@
+{
+  "name": "mimi-poker",
+  "version": "1.0.0",
+  "description": "Texas Hold'em poker pre viacerých hráčov",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patriklaffers-web/mimigame.git"
+  },
+  "bugs": {
+    "url": "https://github.com/patriklaffers-web/mimigame/issues"
+  },
+  "homepage": "https://github.com/patriklaffers-web/mimigame#readme",
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
